@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="Preservica.Api.Tests/Preservica.Api.Tests.csproj" Id="3f9b4768-d7dc-4177-919b-c1c6a43542fc" />
+  </Folder>
+  <Project Path="Preservica.Api/Preservica.Api.csproj" />
+  <Project Path="Preservica.Application/Preservica.Application.csproj" Id="d0e2e2de-c823-4141-ba30-1c567fd9f43c" />
+  <Project Path="Preservica.Domain/Preservica.Domain.csproj" />
+  <Project Path="Preservica.Infrastructure/Preservica.Infrastructure.csproj" Id="c9b198de-9071-4949-9f94-c40fc604a3fe" />
+</Solution>
